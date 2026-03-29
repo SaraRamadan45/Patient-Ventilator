@@ -1,0 +1,17 @@
+2024-04-19   18:00:46 | ERROR | imagePath is not defined
+2024-04-19   18:12:59 | INFO | undefined
+2024-04-19   18:14:29 | INFO | undefined
+2024-04-19   18:14:44 | INFO | undefined
+2024-04-19   18:15:19 | INFO | undefined
+2024-04-19   18:15:30 | INFO | undefined
+2024-04-26   17:28:02 | ERROR | Cannot read properties of null (reading 'image')
+2024-04-26   17:28:12 | ERROR | Cannot read properties of null (reading 'image')
+2024-04-26   17:28:16 | ERROR | Cannot read properties of null (reading 'image')
+2024-05-29   05:04:05 | INFO | undefined
+2024-05-29   05:04:38 | INFO | undefined
+2024-05-29   05:05:08 | INFO | undefined
+2024-05-29   05:05:33 | INFO | undefined
+2024-05-29   05:06:32 | INFO | undefined
+2024-05-29   05:13:34 | INFO | undefined
+2024-05-29   05:26:30 | INFO | undefined
+2024-05-29   05:36:57 | INFO | undefined

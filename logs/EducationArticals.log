@@ -1,0 +1,16 @@
+2024-04-20   14:28:03 | ERROR | data is not defined
+2024-04-20   14:47:15 | ERROR | Cannot read properties of null (reading 'save')
+2024-04-20   14:54:26 | ERROR | The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+2024-04-20   14:55:00 | ERROR | Cannot set properties of null (setting 'artical')
+2024-04-20   14:56:22 | ERROR | Cannot set properties of null (setting 'artical')
+2024-04-20   15:09:27 | INFO | undefined
+2024-04-20   15:09:57 | INFO | undefined
+2024-04-25   11:06:51 | ERROR | E11000 duplicate key error collection: Patient_ven.eduarticals index: _id_ dup key: { _id: ObjectId('6623b554c0fc37b54c08e43d') }
+2024-04-25   11:11:36 | INFO | undefined
+2024-04-25   11:16:15 | INFO | undefined
+2024-04-25   11:17:05 | INFO | undefined
+2024-04-26   17:12:12 | INFO | undefined
+2024-04-26   17:13:21 | ERROR | E11000 duplicate key error collection: Patient_ven.eduarticals index: _id_ dup key: { _id: ObjectId('6623b554c0fc37b54c08e43d') }
+2024-05-29   05:06:52 | INFO | undefined
+2024-05-29   05:07:25 | INFO | undefined
+2024-05-29   05:09:58 | INFO | undefined

@@ -1,0 +1,186 @@
+2024-02-18   13:51:55 | WARN | "firstName" is required
+2024-02-20   00:13:31 | WARN | "firstName" is required
+2024-02-20   12:57:39 | WARN | "firstName" is not allowed
+2024-02-20   12:58:30 | WARN | "email" is required
+2024-02-20   12:58:42 | WARN | "password" is required
+2024-02-21   14:04:26 | WARN | "isAdmine" is not allowed
+2024-02-21   14:05:02 | WARN | "isAdmine" is not allowed
+2024-02-21   14:05:15 | WARN | "isAdmine" is not allowed
+2024-02-26   12:15:36 | WARN | "password" with value "Noor3525!!@33d" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-02-27   11:00:11 | WARN | "password" with value "Ali644$" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-02-27   11:21:26 | WARN | "email" is required
+2024-03-09   14:35:49 | WARN | "email" is required
+2024-03-15   18:04:40 | WARN | "firstName" is required
+2024-03-15   18:04:50 | WARN | "firstName" is required
+2024-03-15   18:05:56 | WARN | "password" is required
+2024-03-15   18:06:15 | WARN | "password" with value "Sara$11234" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-15   18:10:00 | WARN | "firstName" is required
+2024-03-15   18:11:10 | WARN | "firstName" is required
+2024-03-15   19:10:45 | WARN | "LastName" is required
+2024-03-15   19:10:59 | WARN | "LastName" is required
+2024-03-15   19:13:35 | WARN | "firstName" is not allowed to be empty
+2024-03-15   19:13:53 | WARN | "LastName" is required
+2024-03-15   19:14:03 | WARN | "LastName" is required
+2024-03-15   19:15:08 | WARN | "password" is not allowed to be empty
+2024-03-15   19:33:13 | WARN | "firstName" is not allowed to be empty
+2024-03-15   20:02:10 | WARN | "password" with value "Hger23545*" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-16   16:50:29 | WARN | "firstName" is not allowed to be empty
+2024-03-16   16:50:34 | WARN | "firstName" is not allowed to be empty
+2024-03-16   16:51:01 | WARN | "email" must be a valid email
+2024-03-16   16:51:23 | WARN | "email" must be a valid email
+2024-03-16   16:51:42 | WARN | "firstName" is not allowed to be empty
+2024-03-16   16:55:28 | WARN | "password" is required
+2024-03-16   17:01:02 | WARN | "firstName" is not allowed to be empty
+2024-03-16   17:23:08 | WARN | "firstName" is not allowed to be empty
+2024-03-16   17:28:21 | WARN | "firstName" is not allowed to be empty
+2024-03-16   17:28:53 | WARN | "email" must be a valid email
+2024-03-16   17:34:42 | WARN | "firstName" is not allowed to be empty
+2024-03-16   17:37:36 | WARN | "email" must be a valid email
+2024-03-16   17:53:35 | WARN | "email" must be a valid email
+2024-03-16   17:54:21 | WARN | "password" is not allowed to be empty
+2024-03-16   17:56:56 | WARN | "email" must be a valid email
+2024-03-16   17:58:07 | WARN | "password" is not allowed to be empty
+2024-03-16   18:07:16 | WARN | "email" must be a valid email
+2024-03-16   18:07:24 | WARN | "email" must be a valid email
+2024-03-16   18:15:41 | WARN | "email" is not allowed to be empty
+2024-03-16   18:31:51 | WARN | "firstName" is not allowed to be empty
+2024-03-16   18:35:00 | WARN | "firstName" is not allowed to be empty
+2024-03-16   18:36:24 | WARN | "firstName" is not allowed to be empty
+2024-03-16   18:36:43 | WARN | "firstName" is not allowed to be empty
+2024-03-16   18:37:24 | WARN | "firstName" is not allowed to be empty
+2024-03-16   18:37:36 | WARN | "password" with value ",,,,,,,,,,," fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-16   18:42:42 | WARN | "email" is not allowed to be empty
+2024-03-16   18:42:48 | WARN | "firstName" is not allowed to be empty
+2024-03-16   18:42:57 | WARN | "firstName" is not allowed to be empty
+2024-03-16   18:44:39 | WARN | "email" is not allowed to be empty
+2024-03-16   18:44:43 | WARN | "firstName" is not allowed to be empty
+2024-03-16   18:44:44 | WARN | "firstName" is not allowed to be empty
+2024-03-16   18:44:45 | WARN | "firstName" is not allowed to be empty
+2024-03-16   18:44:45 | WARN | "firstName" is not allowed to be empty
+2024-03-16   18:44:45 | WARN | "firstName" is not allowed to be empty
+2024-03-16   18:45:40 | WARN | "firstName" is not allowed to be empty
+2024-03-16   18:45:46 | WARN | "password" with value ",.........." fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-16   18:46:09 | WARN | "firstName" is not allowed to be empty
+2024-03-16   18:46:09 | WARN | "firstName" is not allowed to be empty
+2024-03-16   18:46:10 | WARN | "firstName" is not allowed to be empty
+2024-03-16   18:46:10 | WARN | "firstName" is not allowed to be empty
+2024-03-16   18:46:10 | WARN | "firstName" is not allowed to be empty
+2024-03-16   18:46:10 | WARN | "firstName" is not allowed to be empty
+2024-03-16   18:46:10 | WARN | "firstName" is not allowed to be empty
+2024-03-16   18:47:35 | WARN | "firstName" is not allowed to be empty
+2024-03-16   18:47:44 | WARN | "firstName" is not allowed to be empty
+2024-03-16   18:52:59 | WARN | "firstName" is not allowed to be empty
+2024-03-16   18:54:04 | WARN | "firstName" is not allowed to be empty
+2024-03-16   18:54:25 | WARN | "email" must be a valid email
+2024-03-16   18:54:38 | WARN | "email" is not allowed to be empty
+2024-03-16   19:01:31 | WARN | "firstName" is not allowed to be empty
+2024-03-16   19:02:26 | WARN | "email" is not allowed to be empty
+2024-03-17   17:11:37 | WARN | "firstName" is not allowed to be empty
+2024-03-17   17:13:02 | WARN | "firstName" is not allowed to be empty
+2024-03-17   17:13:02 | WARN | "firstName" is not allowed to be empty
+2024-03-17   17:13:21 | WARN | "password" with value " n76n4nm3m" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-17   17:13:22 | WARN | "password" with value " n76n4nm3m" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-17   17:13:27 | WARN | "password" with value " n76n4nm3mnnmm" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-17   17:24:09 | WARN | "firstName" is not allowed to be empty
+2024-03-17   17:26:25 | WARN | "firstName" is not allowed to be empty
+2024-03-17   17:26:26 | WARN | "firstName" is not allowed to be empty
+2024-03-17   17:26:26 | WARN | "firstName" is not allowed to be empty
+2024-03-17   17:26:26 | WARN | "firstName" is not allowed to be empty
+2024-03-17   17:27:50 | WARN | "email" is not allowed to be empty
+2024-03-18   13:05:10 | WARN | "firstName" is not allowed to be empty
+2024-03-18   13:09:15 | WARN | "firstName" is not allowed to be empty
+2024-03-18   13:09:24 | WARN | "password" with value ",,,,,,,,,,,,,,,8766" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-18   13:09:32 | WARN | "password" with value ",,,,,,,,,,,,,,,876kk6D" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-18   13:20:32 | WARN | "email" is not allowed to be empty
+2024-03-18   13:20:42 | WARN | "password" with value "mmmmmmmmmmmmmmmm,l" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-18   13:21:05 | WARN | "password" with value "mmmmmmmmmmmmmmmm,S78" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-18   13:22:33 | WARN | "password" with value "mmmmmmmmmmmmmmmm,S78" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-18   13:22:39 | WARN | "firstName" is not allowed to be empty
+2024-03-18   13:34:32 | WARN | "password" with value " Arafet5677" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-18   14:12:34 | WARN | "firstName" is not allowed to be empty
+2024-03-18   14:21:15 | WARN | "email" is not allowed to be empty
+2024-03-18   14:53:48 | WARN | "password" with value ",,.kkKL98" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-18   14:53:49 | WARN | "password" with value ",,.kkKL98" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-18   14:53:49 | WARN | "password" with value ",,.kkKL98" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-18   14:55:26 | WARN | "firstName" is not allowed to be empty
+2024-03-19   13:46:53 | WARN | "email" must be a valid email
+2024-03-19   13:49:22 | WARN | "password" with value ",MMMMMSRtg5678" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-19   13:52:53 | WARN | "password" with value "mm,,FDDRTRSY" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-19   13:54:16 | WARN | "email" is not allowed to be empty
+2024-03-19   13:54:28 | WARN | "email" is not allowed to be empty
+2024-03-19   13:54:33 | WARN | "firstName" is not allowed to be empty
+2024-03-19   13:55:06 | WARN | "email" is not allowed to be empty
+2024-03-19   13:55:14 | WARN | "password" with value " mmmmmmmmmmmmmm" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-19   13:55:46 | WARN | "email" is not allowed to be empty
+2024-03-19   13:57:31 | WARN | "firstName" is not allowed to be empty
+2024-03-19   13:57:46 | WARN | "email" is not allowed to be empty
+2024-03-19   13:59:37 | WARN | "email" is not allowed to be empty
+2024-03-19   14:01:16 | WARN | "firstName" is not allowed to be empty
+2024-03-19   14:01:40 | WARN | "firstName" is not allowed to be empty
+2024-03-19   14:02:01 | WARN | "email" is not allowed to be empty
+2024-03-19   14:05:22 | WARN | "email" is not allowed to be empty
+2024-03-19   14:05:43 | WARN | "email" is not allowed to be empty
+2024-03-19   14:07:49 | WARN | "email" is not allowed to be empty
+2024-03-19   14:19:39 | WARN | "firstName" is not allowed to be empty
+2024-03-19   14:22:24 | WARN | "firstName" is not allowed to be empty
+2024-03-20   23:26:57 | WARN | "password" with value "NNNMMC,,Jr566" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-22   17:40:33 | WARN | "firstName" is not allowed to be empty
+2024-03-22   17:42:50 | WARN | "email" is not allowed to be empty
+2024-03-22   17:44:23 | WARN | "firstName" is not allowed to be empty
+2024-03-22   17:44:30 | WARN | "password" is not allowed to be empty
+2024-03-22   17:45:02 | WARN | "password" is not allowed to be empty
+2024-03-22   17:45:48 | WARN | "firstName" is not allowed to be empty
+2024-03-22   17:46:50 | WARN | "email" is not allowed to be empty
+2024-03-22   17:46:54 | WARN | "firstName" is not allowed to be empty
+2024-03-22   17:49:33 | WARN | "email" is not allowed to be empty
+2024-03-22   17:49:47 | WARN | "firstName" is not allowed to be empty
+2024-03-25   19:28:59 | WARN | "firstName" is required
+2024-03-25   20:06:56 | WARN | Password must contain at least one uppercase letter, one lowercase letter, one digit, and one special character.
+2024-03-25   20:07:36 | WARN | Password must contain at least one uppercase letter, one lowercase letter, one digit, and one special character.
+2024-03-25   20:07:51 | WARN | Password must contain at least one uppercase letter, one lowercase letter, one digit, and one special character.
+2024-03-25   20:14:44 | WARN | Password must contain at least one uppercase letter, one lowercase letter, one digit, and one special character.
+2024-03-25   20:15:04 | WARN | Password must contain at least one uppercase letter, one lowercase letter, one digit, and one special character.
+2024-03-25   20:15:18 | WARN | Password must contain at least one uppercase letter, one lowercase letter, one digit, and one special character.
+2024-03-25   20:15:51 | WARN | Password must contain at least one uppercase letter, one lowercase letter, one digit, and one special character.
+2024-03-25   20:16:15 | WARN | Password must contain at least one uppercase letter, one lowercase letter, one digit, and one special character.
+2024-03-26   16:17:28 | WARN | Password must contain at least one uppercase letter, one lowercase letter, one digit, and one special character.
+2024-03-26   16:18:20 | WARN | Password must contain at least one uppercase letter, one lowercase letter, one digit, and one special character.
+2024-03-26   16:18:23 | WARN | Password must contain at least one uppercase letter, one lowercase letter, one digit, and one special character.
+2024-03-26   16:18:49 | WARN | Password must contain at least one uppercase letter, one lowercase letter, one digit, and one special character.
+2024-03-26   16:19:08 | WARN | Password must contain at least one uppercase letter, one lowercase letter, one digit, and one special character.
+2024-03-26   16:19:38 | WARN | Password must contain at least one uppercase letter, one lowercase letter, one digit, and one special character.
+2024-03-26   16:20:37 | WARN | "password" with value "Hagerr5#" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-26   16:20:43 | WARN | "password" with value "Hagerr5#" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-26   16:20:44 | WARN | "password" with value "Hagerr5#" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-26   16:20:44 | WARN | "password" with value "Hagerr5#" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-26   16:20:44 | WARN | "password" with value "Hagerr5#" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-26   16:20:44 | WARN | "password" with value "Hagerr5#" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-26   16:20:45 | WARN | "password" with value "Hagerr5#" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-26   17:57:56 | WARN | "password" with value "nmfn." fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-26   17:59:48 | WARN | "password" with value "nmfn." fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-03-28   16:53:09 | WARN | "email" must be a valid email
+2024-04-01   13:58:45 | WARN | "email" must be a valid email
+2024-04-01   13:59:04 | WARN | "email" must be a valid email
+2024-04-01   13:59:09 | WARN | "email" must be a valid email
+2024-04-01   17:08:04 | WARN | "password" with value "   " fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-04-01   17:10:37 | WARN | "password" with value ",mmmmmm" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-04-01   17:10:49 | WARN | "password" with value ",mmmmmm" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-04-01   17:11:29 | WARN | "password" with value ",mmmmmm" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-04-02   00:52:31 | WARN | "password" with value "nmklkl;ll;" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-04-15   17:28:15 | WARN | "firstName" is required
+2024-04-15   17:29:08 | WARN | "firstName" is not allowed
+2024-04-15   17:35:05 | WARN | "email" is required
+2024-04-15   17:35:16 | WARN | "password" is required
+2024-04-17   17:51:45 | WARN | "password" with value "SohAli84&" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-04-18   17:00:08 | WARN | "email" is required
+2024-04-18   17:11:09 | WARN | "email" is required
+2024-04-18   17:28:54 | WARN | "email" is required
+2024-04-25   10:51:25 | WARN | "email" is required
+2024-04-25   11:06:29 | WARN | "email" is required
+2024-04-26   13:52:53 | WARN | "email" is required
+2024-04-26   15:59:02 | WARN | "email" is required
+2024-04-26   17:37:54 | WARN | "email" is required
+2024-04-26   18:02:31 | WARN | "email" is required
+2024-05-15   23:01:45 | WARN | "password" with value "soha@gmail.com" fails to match the required pattern: /^[a-zA-Z0-9]{3,30}$/
+2024-05-29   05:04:48 | WARN | "email" is required
+2024-05-29   05:12:54 | WARN | "email" is required
